@@ -48,23 +48,86 @@
             font-size: 1.1em;
         }
         
-        .intro-box {
-            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
-            color: white;
+        .preparation-section {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+            color: #333;
             padding: 30px;
             border-radius: 15px;
             margin-bottom: 40px;
             box-shadow: 0 10px 30px rgba(0,0,0,0.2);
         }
         
-        .intro-box h2 {
+        .preparation-section h2 {
             margin-bottom: 15px;
             font-size: 1.8em;
+            color: #d63384;
         }
         
-        .intro-box p {
+        .preparation-section p {
             line-height: 1.6;
             font-size: 1.05em;
+            margin-bottom: 20px;
+        }
+        
+        .join-groups-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .group-join-btn {
+            background: white;
+            color: #d63384;
+            padding: 12px 20px;
+            border: 2px solid #d63384;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            text-align: center;
+            transition: all 0.3s;
+            display: block;
+        }
+        
+        .group-join-btn:hover {
+            background: #d63384;
+            color: white;
+            transform: translateY(-2px);
+        }
+        
+        .quick-templates {
+            background: #e3f2fd;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 40px;
+        }
+        
+        .quick-templates h3 {
+            color: #1976d2;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .template-buttons {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        
+        .template-btn {
+            background: #1976d2;
+            color: white;
+            padding: 15px 20px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        
+        .template-btn:hover {
+            background: #1565c0;
+            transform: scale(1.05);
         }
         
         .form-section {
@@ -86,7 +149,7 @@
             font-size: 1.05em;
         }
         
-        input, textarea {
+        input, textarea, select {
             width: 100%;
             padding: 12px 15px;
             border: 2px solid #e0e0e0;
@@ -96,7 +159,7 @@
             font-family: inherit;
         }
         
-        input:focus, textarea:focus {
+        input:focus, textarea:focus, select:focus {
             outline: none;
             border-color: #667eea;
             box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
@@ -106,6 +169,41 @@
             resize: vertical;
             min-height: 120px;
             line-height: 1.5;
+        }
+        
+        .whatsapp-section {
+            background: #dcf8c6;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 4px solid #25d366;
+        }
+        
+        .whatsapp-section h4 {
+            color: #25d366;
+            margin-bottom: 10px;
+        }
+        
+        .whatsapp-controls {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .create-group-btn {
+            background: #25d366;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        
+        .create-group-btn:hover {
+            background: #128c7e;
         }
         
         .generate-btn {
@@ -126,10 +224,6 @@
         .generate-btn:hover {
             transform: translateY(-2px);
             box-shadow: 0 15px 40px rgba(102, 126, 234, 0.4);
-        }
-        
-        .generate-btn:active {
-            transform: translateY(0);
         }
         
         .templates-section {
@@ -202,6 +296,12 @@
             font-size: 0.95em;
         }
         
+        .template-actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        
         .copy-btn {
             background: #28a745;
             color: white;
@@ -222,6 +322,21 @@
         .copy-btn.copied {
             background: #6c757d;
             animation: pulse 0.5s;
+        }
+        
+        .edit-btn {
+            background: #ffc107;
+            color: #333;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        
+        .edit-btn:hover {
+            background: #e0a800;
         }
         
         @keyframes pulse {
@@ -258,51 +373,19 @@
             background: white;
         }
         
-        .resources-section {
-            background: #f0f8ff;
-            padding: 30px;
-            border-radius: 15px;
-            margin: 40px 0;
-            text-align: center;
-        }
-        
-        .resources-section h3 {
-            color: #333;
-            margin-bottom: 20px;
-        }
-        
-        .resource-link {
-            display: inline-block;
-            margin: 10px;
-            padding: 12px 25px;
-            background: white;
-            color: #667eea;
-            text-decoration: none;
-            border-radius: 25px;
-            font-weight: 600;
-            transition: all 0.3s;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-        }
-        
-        .resource-link:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
-        }
-        
-        .whatsapp-instruction {
-            background: #dcf8c6;
-            padding: 20px;
-            border-radius: 10px;
-            margin: 20px 0;
-            border-left: 4px solid #25d366;
-        }
-        
-        .example-section {
+        .warning-box {
             background: #fff3cd;
-            padding: 30px;
-            border-radius: 15px;
-            margin-top: 50px;
-            border: 2px dashed #ffc107;
+            border: 1px solid #ffeaa7;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 15px 0;
+            color: #856404;
+        }
+        
+        .warning-box.red {
+            background: #f8d7da;
+            border-color: #f5c6cb;
+            color: #721c24;
         }
         
         .tip {
@@ -313,6 +396,72 @@
             border-radius: 5px;
             color: #0c5460;
         }
+        
+        .resources-section {
+            background: #f0f8ff;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        
+        .variation-controls {
+            background: #e8f5e8;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        
+        .variation-controls h4 {
+            color: #155724;
+            margin-bottom: 15px;
+        }
+        
+        .checkbox-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+        }
+        
+        .modal-content {
+            background-color: white;
+            margin: 5% auto;
+            padding: 30px;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 600px;
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+        
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        
+        .close:hover {
+            color: black;
+        }
     </style>
 </head>
 <body>
@@ -320,14 +469,37 @@
         <h1>🎉 Event Template Generator</h1>
         <p class="subtitle">Create perfect posts for all your community groups in seconds!</p>
         
-        <div class="intro-box">
-            <h2>✨ How This Works</h2>
+        <!-- Preparation Section -->
+        <div class="preparation-section">
+            <h2>🚀 FIRST: Join These Groups!</h2>
             <p>
-                This tool helps you create personalized event announcements for different community groups in Bern! 
-                Simply fill in your event details below, and we'll generate tailored messages for each platform. 
-                Each message will be customized to fit the specific community's vibe and expectations. 
-                Just copy, paste, and share! 🚀
+                <strong>Important:</strong> Some groups require approval and take a few days to join. 
+                Join these groups first, then come back to create your event templates!
             </p>
+            <div class="join-groups-grid">
+                <a href="https://connectbern.ch/groups/lets-bern/" target="_blank" class="group-join-btn">Join Let's Bern (Request)</a>
+                <a href="https://connectbern.ch/groups/allerlei-menschliches/" target="_blank" class="group-join-btn">Join Allerlei Menschliches</a>
+                <a href="https://connectbern.ch/groups/non-commercial-marketplace/join" target="_blank" class="group-join-btn">Join Uncomm. Marketplace</a>
+                <a href="https://t.me/bernunkoagenda" target="_blank" class="group-join-btn">Join Unko Agenda (Telegram)</a>
+                <a href="https://t.me/eventsbern" target="_blank" class="group-join-btn">Join Events Bern (Telegram)</a>
+                <a href="https://connectbern.ch/groups/connect-bern/join" target="_blank" class="group-join-btn">Join Connect Bern</a>
+                <a href="https://connectbern.ch/groups/vegan-bern/join" target="_blank" class="group-join-btn">Join Vegan Bern</a>
+                <a href="https://connectbern.ch/groups/it-group/join" target="_blank" class="group-join-btn">Join IT Enthusiasts</a>
+            </div>
+        </div>
+
+        <!-- Quick Templates Section -->
+        <div class="quick-templates">
+            <h3>⚡ Quick Event Templates</h3>
+            <p>Use these pre-made templates for common events:</p>
+            <div class="template-buttons">
+                <button class="template-btn" onclick="loadEventTemplate('language-exchange')">🌍 Language Exchange</button>
+                <button class="template-btn" onclick="loadEventTemplate('board-games')">🎲 Board Game Night</button>
+                <button class="template-btn" onclick="loadEventTemplate('potluck')">🍽️ Potluck Dinner</button>
+                <button class="template-btn" onclick="loadEventTemplate('hiking')">🥾 Hiking/Walking</button>
+                <button class="template-btn" onclick="loadEventTemplate('picnic')">🧺 Park Picnic</button>
+                <button class="template-btn" onclick="loadEventTemplate('movie')">🎬 Movie Night</button>
+            </div>
         </div>
         
         <div class="form-section">
@@ -335,48 +507,81 @@
             
             <div class="form-group">
                 <label for="yourName">Your Name 👤</label>
-                <input type="text" id="yourName" placeholder="e.g., Elena">
+                <input type="text" id="yourName" placeholder="e.g., Elena, Miruna">
             </div>
             
             <div class="form-group">
                 <label for="eventName">Event Name 🎯</label>
-                <input type="text" id="eventName" placeholder="e.g., Language Exchange, Board Game Night, Potluck Dinner">
+                <input type="text" id="eventName" placeholder="e.g., Language Exchange 🌍💬, Board Game Night 🎲">
+                <small style="color: #666; font-style: italic;">Tip: Add relevant emojis to make your event stand out!</small>
             </div>
             
             <div class="form-group">
                 <label for="eventDescription">Event Description 📋</label>
-                <textarea id="eventDescription" placeholder="Describe your event in 2-3 sentences. What makes it special? What can people expect? Keep it warm and inviting!
-
-Example: Join us for a cozy evening of language practice and cultural exchange! We'll have native speakers of various languages, fun conversation games, and snacks to share. Perfect for making new friends while improving your language skills!"></textarea>
+                <textarea id="eventDescription" placeholder="Describe your event in 2-3 sentences. What makes it special? What can people expect? Keep it warm and inviting!"></textarea>
             </div>
             
             <div class="form-group">
                 <label for="eventDateTime">When? 📅</label>
-                <input type="text" id="eventDateTime" placeholder="e.g., Every Wednesday at 19:00, or This Saturday at 15:00">
+                <input type="text" id="eventDateTime" placeholder="e.g., Wednesday, August 13th at 19:00, or This Saturday at 15:00">
+                <small style="color: #666;">Be specific! Don't use words like 'tomorrow' - write the exact date and time.</small>
             </div>
             
             <div class="form-group">
                 <label for="eventLocation">Where? 📍</label>
-                <input type="text" id="eventLocation" placeholder="e.g., Mobiju Park, Our apartment near Wankdorf, Bärenplatz">
+                <input type="text" id="eventLocation" placeholder="e.g., Mobiju Park near the barbecue area, Our apartment near Wankdorf">
+                <small style="color: #666;">Be as specific as possible. Consider adding a Google Maps link!</small>
+            </div>
+
+            <!-- WhatsApp Group Section -->
+            <div class="whatsapp-section">
+                <h4>💬 WhatsApp Group Coordination</h4>
+                <p>Create a WhatsApp group for your event to make coordination easier!</p>
+                <div class="whatsapp-controls">
+                    <button class="create-group-btn" onclick="showWhatsAppInstructions()">How to Create Group</button>
+                    <input type="text" id="whatsappLink" placeholder="Paste WhatsApp group invite link here (optional)" style="flex: 1; margin-left: 10px;">
+                </div>
             </div>
             
             <div class="form-group">
                 <label for="additionalInfo">Additional Info (Optional) ℹ️</label>
                 <textarea id="additionalInfo" placeholder="Any special instructions, what to bring, accessibility info, etc."></textarea>
             </div>
+
+            <!-- Variation Controls -->
+            <div class="variation-controls">
+                <h4>🎨 Message Variations</h4>
+                <p>Add variety to avoid seeming like spam across different groups:</p>
+                <div class="checkbox-group">
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="addRandomEmojis" checked>
+                        <label for="addRandomEmojis">Add random emojis</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="varyGreetings" checked>
+                        <label for="varyGreetings">Vary greetings</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="addPersonalTouch">
+                        <label for="addPersonalTouch">Add personal touches</label>
+                    </div>
+                </div>
+            </div>
             
             <button class="generate-btn" onclick="generateTemplates()">Generate All Templates! 🎨</button>
-        </div>
-        
-        <div class="whatsapp-instruction">
-            <strong>💬 Important:</strong> Create a WhatsApp group for your event! Let people know they can either join the group or message you privately. This makes coordination much easier! 
         </div>
         
         <div class="templates-section" id="templatesSection">
             <h2 class="section-title">Your Generated Templates</h2>
             
             <div class="tip">
-                💡 <strong>Pro Tip:</strong> Feel free to adjust each template to better match your personal style or add specific details for each group!
+                💡 <strong>Pro Tips:</strong> 
+                <ul style="margin-top: 10px;">
+                    <li>Don't post the same event to all groups at once - spread it out over time</li>
+                    <li>Slightly modify each template to avoid being seen as spam</li>
+                    <li>For recurring events, change the description slightly each time</li>
+                    <li>New people posting brings fresh energy - encourage others to post too!</li>
+                </ul>
             </div>
             
             <h3 style="color: #ff6b6b; margin: 30px 0 20px;">🔥 Most Important Groups (Join these first!)</h3>
@@ -385,40 +590,86 @@ Example: Join us for a cozy evening of language practice and cultural exchange! 
             <h3 style="color: #4ecdc4; margin: 30px 0 20px;">📱 Social Media & General Platforms</h3>
             <div id="socialMediaTemplates"></div>
             
-            <h3 style="color: #95e1d3; margin: 30px 0 20px;">🎯 Other Relevant Groups</h3>
-            <div id="otherGroups"></div>
+            <h3 style="color: #95e1d3; margin: 30px 0 20px;">🎯 Specialized Groups</h3>
+            <div id="specializedGroups"></div>
         </div>
         
         <div class="resources-section">
             <h3>🎨 Need a Poster?</h3>
-            <p style="margin-bottom: 20px;">Check out Krisha's Canva template and adapt it for your event!</p>
-            <a href="https://www.canva.com" target="_blank" class="resource-link">Open Canva Template</a>
+            <p style="margin-bottom: 20px;">Use Canva to create eye-catching event posters!</p>
+            <a href="https://www.canva.com" target="_blank" style="display: inline-block; margin: 10px; padding: 12px 25px; background: white; color: #667eea; text-decoration: none; border-radius: 25px; font-weight: 600; transition: all 0.3s; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">Open Canva</a>
             <p style="margin-top: 20px; color: #666; font-size: 0.9em;">
-                Remember to customize the poster with your event details and add your own creative touch! 
-                Include the poster when posting in visual-friendly platforms like Instagram and Facebook.
+                Create a poster and include it when posting on visual platforms like Instagram and Facebook!
             </p>
         </div>
-        
-        <div class="example-section">
-            <h3>📚 Example: Language Exchange Event</h3>
-            <p style="margin: 20px 0;">Here's a complete example for a Language Exchange event that's already been successful:</p>
-            <div style="background: white; padding: 20px; border-radius: 10px; margin-top: 20px;">
-                <strong>Event:</strong> Weekly Language Exchange<br>
-                <strong>When:</strong> Every Wednesday at 19:00<br>
-                <strong>Where:</strong> Mobiju Park / Our apartment<br>
-                <strong>Description:</strong> Meet people from around the world, practice languages, and have fun! We have native speakers of Italian, Hungarian, Hebrew, Spanish, Persian, French, and more. Perfect setting for practicing almost any language while making new friends! 🌍💬
+    </div>
+
+    <!-- WhatsApp Instructions Modal -->
+    <div id="whatsappModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeWhatsAppModal()">&times;</span>
+            <h3>📱 Creating a WhatsApp Group</h3>
+            <ol style="line-height: 1.8; margin: 20px 0;">
+                <li>Open WhatsApp and go to the "Chats" tab</li>
+                <li>Tap "New Group" (or the + icon and select "New Group")</li>
+                <li>Add yourself and optionally 1-2 organizers</li>
+                <li>Name your group: "Language Exchange - Aug 13" (use your event name and date)</li>
+                <li>Tap "Create"</li>
+                <li>Go to Group Info → Invite to Group via Link → Copy Link</li>
+                <li>Paste the link in the form above</li>
+            </ol>
+            <div style="background: #fff3cd; padding: 15px; border-radius: 10px; margin: 15px 0;">
+                <strong>💡 Pro Tips:</strong>
+                <ul style="margin-top: 10px;">
+                    <li>Set group to "Invite only" in settings</li>
+                    <li>Enable "Approve new members" to filter difficult people</li>
+                    <li>Pin a welcome message with event details</li>
+                </ul>
             </div>
         </div>
     </div>
     
     <script>
+        const eventTemplates = {
+            'language-exchange': {
+                name: 'Language Exchange 🌍💬',
+                description: 'Meet people from around the world, practice languages, and have fun! We have native speakers of various languages, fun conversation games, and a welcoming atmosphere. Perfect for making new friends while improving your language skills!',
+                additional: 'All levels welcome! We might move to a cozy apartment later - ask privately for the address if you come late.'
+            },
+            'board-games': {
+                name: 'Board Game Night 🎲',
+                description: 'Join us for an evening of strategy, laughter, and friendly competition! We have a variety of games for all skill levels, from party games to deep strategy. Bring your favorite game or just bring yourself!',
+                additional: 'Games provided, but feel free to bring your favorites! Snacks and drinks available.'
+            },
+            'potluck': {
+                name: 'Potluck Dinner 🍽️',
+                description: 'Bring a dish to share and enjoy a diverse feast with wonderful people! Experience flavors from around the world while making new connections. Vegetarian and vegan options welcome!',
+                additional: 'Please bring enough for 6-8 people. We\'ll provide plates, utensils, and drinks!'
+            },
+            'hiking': {
+                name: 'Group Hike 🥾',
+                description: 'Explore the beautiful nature around Bern with fellow outdoor enthusiasts! This will be a moderate hike suitable for most fitness levels, with stunning views and great company.',
+                additional: 'Bring water, comfortable shoes, and weather-appropriate clothing. Meeting point details will be shared closer to the date.'
+            },
+            'picnic': {
+                name: 'Park Picnic 🧺',
+                description: 'Enjoy the outdoors with a relaxed picnic in the park! Bring food to share, games to play, and good vibes. Perfect for a sunny day and meeting new people in a casual setting.',
+                additional: 'Bring a blanket and something to share! We\'ll have frisbee, cards, and other activities available.'
+            },
+            'movie': {
+                name: 'Movie Night 🎬',
+                description: 'Cozy movie screening followed by discussion and snacks! We\'ll watch a great film (genre TBD based on group preference) in a comfortable setting with fellow film lovers.',
+                additional: 'Popcorn and drinks provided! Movie selection will be announced soon - suggestions welcome!'
+            }
+        };
+
         const platforms = {
             important: [
                 {
                     name: "Let's Bern",
                     link: "https://connectbern.ch/groups/lets-bern/",
-                    description: "Main community hub - request to join a few days before posting!",
-                    template: (data) => `Hey Let's Bern community! 👋
+                    description: "Main community hub - request to join a few days before posting! (13k+ members)",
+                    template: (data) => generateVariation(`Hey Let's Bern community! 👋
 
 I'm ${data.name} and I'm organizing a ${data.eventName}! 🎉
 
@@ -427,15 +678,16 @@ ${data.description}
 📅 ${data.dateTime}
 📍 ${data.location}
 
-${data.additional ? data.additional + '\n\n' : ''}I've created a WhatsApp group for coordination - message me privately to join, or just show up! Everyone's welcome! 
+${data.additional ? data.additional + '\n\n' : ''}${getWhatsAppMessage(data)}
 
-Looking forward to meeting you all! ✨`
+Looking forward to meeting you all! ✨`, 'friendly'),
+                    warning: "Post sparingly here - it's a large group. Make sure your content adds value!"
                 },
                 {
                     name: "Allerlei Menschliches",
-                    link: "#",
+                    link: "https://connectbern.ch/groups/allerlei-menschliches/",
                     description: "Diverse community group - request to join in advance",
-                    template: (data) => `Hallo zusammen! 🌈
+                    template: (data) => generateVariation(`Hallo zusammen! 🌈
 
 ${data.name} here with something fun for our community - a ${data.eventName}!
 
@@ -444,15 +696,15 @@ ${data.description}
 ⏰ ${data.dateTime}
 📍 ${data.location}
 
-${data.additional ? data.additional + '\n\n' : ''}Feel free to join our WhatsApp group or write me directly if you'd like to come!
+${data.additional ? data.additional + '\n\n' : ''}${getWhatsAppMessage(data)}
 
-Can't wait to see you there! 💫`
+Can't wait to see you there! 💫`, 'warm')
                 },
                 {
                     name: "Uncommercial Marketplace",
                     link: "https://connectbern.ch/groups/non-commercial-marketplace/join",
-                    description: "For free community events and exchanges",
-                    template: (data) => `Free community event alert! 🎊
+                    description: "For free community events and exchanges (13k+ members)",
+                    template: (data) => generateVariation(`Free community event alert! 🎊
 
 Hi everyone, I'm ${data.name} and I'm hosting a ${data.eventName} - completely free and open to all!
 
@@ -461,43 +713,44 @@ ${data.description}
 When: ${data.dateTime}
 Where: ${data.location}
 
-${data.additional ? data.additional + '\n\n' : ''}No commercial interests, just community vibes! Message me for the WhatsApp group or more info 😊`
+${data.additional ? data.additional + '\n\n' : ''}No commercial interests, just community vibes! ${getWhatsAppMessage(data)} 😊`, 'community'),
+                    warning: "⚠️ Don't post recurring events here regularly - vary your approach and timing!"
                 },
                 {
                     name: "Unko Agenda",
                     link: "https://t.me/bernunkoagenda",
-                    description: "Telegram group for alternative events",
-                    template: (data) => `🌟 ${data.eventName} 🌟
+                    description: "Telegram group for alternative/non-commercial events",
+                    template: (data) => generateVariation(`🌟 ${data.eventName} 🌟
 
 ${data.description}
 
 📅 ${data.dateTime}
 📍 ${data.location}
 
-${data.additional ? data.additional + '\n\n' : ''}Organized by ${data.name} - DM for WhatsApp group!
+${data.additional ? data.additional + '\n\n' : ''}Organized by ${data.name} - DM for details or ${getWhatsAppMessage(data, true)}!
 
-See you there! ✌️`
+See you there! ✌️`, 'alternative')
                 },
                 {
                     name: "Events in Bern",
                     link: "https://t.me/eventsbern",
                     description: "Main Telegram channel for Bern events",
-                    template: (data) => `📢 ${data.eventName}
+                    template: (data) => generateVariation(`📢 ${data.eventName}
 
 ${data.description}
 
 ⏰ ${data.dateTime}
 📍 ${data.location}
 
-${data.additional ? data.additional + '\n\n' : ''}Contact: ${data.name} (DM for details/WhatsApp group)
+${data.additional ? data.additional + '\n\n' : ''}Contact: ${data.name} (${getWhatsAppMessage(data, true)})
 
-Everyone welcome! 🎉`
+Everyone welcome! 🎉`, 'official')
                 },
                 {
                     name: "Vorwärts Links",
                     link: "https://t.me/joinchat/E2kynkdsZXd1x7lXB6wdJw",
                     description: "Progressive community group",
-                    template: (data) => `I think this project aligns with the values here, so I'm posting this message! ✊
+                    template: (data) => generateVariation(`This aligns with our community values, so sharing here! ✊
 
 Hey everyone, I'm ${data.name} and I'm organizing a ${data.eventName}! 🌟
 
@@ -506,15 +759,15 @@ ${data.description}
 🕐 ${data.dateTime}
 📍 ${data.location}
 
-${data.additional ? data.additional + '\n\n' : ''}This is about building community and bringing people together! Write me privately if you'd like to come and I'll add you to our WhatsApp group!
+${data.additional ? data.additional + '\n\n' : ''}This is about building community and bringing people together! ${getWhatsAppMessage(data)}
 
-Looking forward to seeing you all! ❤️💬🌍`
+Looking forward to seeing you all! ❤️💬🌍`, 'progressive')
                 },
                 {
                     name: "Connect Bern",
                     link: "https://connectbern.ch/groups/connect-bern/join",
                     description: "Main Connect Bern community",
-                    template: (data) => `Hello Connect Bern! 🌻
+                    template: (data) => generateVariation(`Hello Connect Bern! 🌻
 
 ${data.name} here! I'm excited to invite you to our ${data.eventName}!
 
@@ -523,9 +776,9 @@ ${data.description}
 📆 ${data.dateTime}
 📍 ${data.location}
 
-${data.additional ? data.additional + '\n\n' : ''}Join our WhatsApp group for updates or just message me directly!
+${data.additional ? data.additional + '\n\n' : ''}${getWhatsAppMessage(data)}
 
-Hope to see many of you there! 🤗`
+Hope to see many of you there! 🤗`, 'friendly')
                 }
             ],
             social: [
@@ -539,9 +792,9 @@ ${data.description}
 📅 ${data.dateTime}
 📍 ${data.location}
 
-${data.additional ? data.additional + '\n\n' : ''}DM for details! Link in bio for WhatsApp group 💬
+${data.additional ? data.additional + '\n\n' : ''}DM for details! ${data.whatsappLink ? 'Link in bio for WhatsApp group' : 'Message me to join our group'} 💬
 
-#BernEvents #${data.eventName.replace(/\s+/g, '')} #CommunityBern #MeetNewPeople #BernSwitzerland #SwissEvents`
+#BernEvents #${data.eventName.replace(/\s+|[^\w]/g, '')} #CommunityBern #MeetNewPeople #BernSwitzerland #SwissEvents`
                 },
                 {
                     name: "Facebook",
@@ -555,11 +808,11 @@ ${data.description}
 📅 WHEN: ${data.dateTime}
 📍 WHERE: ${data.location}
 
-${data.additional ? data.additional + '\n\n' : ''}We have a WhatsApp group for coordination - comment below or message me to join!
+${data.additional ? data.additional + '\n\n' : ''}${getWhatsAppMessage(data, false, 'Comment below or message me')}
 
 Please share with friends who might be interested! See you there! 🌟
 
-#BernEvents #Community #${data.eventName.replace(/\s+/g, '')}`
+#BernEvents #Community #${data.eventName.replace(/\s+|[^\w]/g, '')}`
                 },
                 {
                     name: "Couchsurfing",
@@ -575,7 +828,7 @@ Perfect opportunity to meet locals and fellow travelers!
 📅 ${data.dateTime}
 📍 ${data.location}
 
-${data.additional ? data.additional + '\n\n' : ''}Message me for our WhatsApp group or just show up! All travelers and locals welcome!
+${data.additional ? data.additional + '\n\n' : ''}${getWhatsAppMessage(data, false, 'Message me')} All travelers and locals welcome!
 
 See you there! 🌍✈️`
                 },
@@ -591,14 +844,62 @@ Details:
 • Date & Time: ${data.dateTime}
 • Location: ${data.location}
 ${data.additional ? '• ' + data.additional + '\n' : ''}
-Join our WhatsApp group for updates - message the organizer (${data.name})!
+${getWhatsAppMessage(data, false, 'Message the organizer (' + data.name + ')')}!
 
 Everyone is welcome, no experience necessary! Looking forward to meeting you all!`
                 }
             ],
-            other: [
+            specialized: [
                 {
-                    name: "Foodsharing",
+                    name: "Bernese Swiss German Group",
+                    link: "https://connectbern.ch/groups/bernese-swiss-german/",
+                    description: "For language practice events",
+                    template: (data) => `Grüessech! 🇨🇭
+
+${data.name} here! Perfect for practicing Bernese/Swiss German: ${data.eventName}!
+
+${data.description}
+
+📅 ${data.dateTime}
+📍 ${data.location}
+
+Great chance to practice local dialect! ${getWhatsAppMessage(data)}`,
+                    relevantFor: ['language-exchange']
+                },
+                {
+                    name: "German Class Group",
+                    link: "https://connectbern.ch/groups/german-class/",
+                    description: "German language learners",
+                    template: (data) => `Hallo Deutsch-Lerner! 🇩🇪
+
+${data.eventName} - perfect for practicing German outside class!
+
+${data.description}
+
+📅 ${data.dateTime}
+📍 ${data.location}
+
+${getWhatsAppMessage(data)} All German levels welcome!`,
+                    relevantFor: ['language-exchange']
+                },
+                {
+                    name: "Games Group",
+                    link: "https://connectbern.ch/groups/games/",
+                    description: "Board games and gaming community",
+                    template: (data) => `Game on! 🎮
+
+${data.eventName} for all gaming enthusiasts!
+
+${data.description}
+
+📅 ${data.dateTime}
+📍 ${data.location}
+
+${getWhatsAppMessage(data)} Let's play!`,
+                    relevantFor: ['board-games']
+                },
+                {
+                    name: "Foodsharing Bern",
                     link: "https://t.me/+6BW8_iU7EZo0MmU0",
                     description: "For events involving food sharing",
                     template: (data) => `🥘 Food-friendly event: ${data.eventName}!
@@ -612,7 +913,8 @@ Feel free to bring food to share (but not required)!
 📅 ${data.dateTime}
 📍 ${data.location}
 
-Message for WhatsApp group! 🍽️✨`
+${getWhatsAppMessage(data)} 🍽️✨`,
+                    relevantFor: ['potluck', 'picnic']
                 },
                 {
                     name: "Vegan Bern",
@@ -629,22 +931,23 @@ Vegan snacks/options available!
 📅 ${data.dateTime}
 📍 ${data.location}
 
-DM for details! 💚`
+${getWhatsAppMessage(data)} 💚`,
+                    relevantFor: ['potluck', 'picnic']
                 },
                 {
-                    name: "IT Enthusiasts",
+                    name: "IT Enthusiasts Bern",
                     link: "https://connectbern.ch/groups/it-group/join",
                     description: "Tech community events",
                     template: (data) => `💻 Tech folks welcome: ${data.eventName}!
 
 ${data.description}
 
-Great networking opportunity!
+Great networking opportunity for techies!
 
 📅 ${data.dateTime}
 📍 ${data.location}
 
-- ${data.name} (DM for WhatsApp) 🚀`
+- ${data.name} (${getWhatsAppMessage(data, true)}) 🚀`
                 },
                 {
                     name: "Stuff for Kids",
@@ -659,11 +962,98 @@ Kids welcome!
 📅 ${data.dateTime}
 📍 ${data.location}
 
-Contact ${data.name} for info! 🎈`
+Contact ${data.name} for info! 🎈`,
+                    relevantFor: ['picnic']
+                },
+                {
+                    name: "Sippe Bern",
+                    link: "https://connectbern.ch/groups/sippe-bern/",
+                    description: "Spiritual/community clan group",
+                    template: (data) => `Community gathering: ${data.eventName} 🕯️
+
+${data.description}
+
+Building connections and community spirit.
+
+📅 ${data.dateTime}
+📍 ${data.location}
+
+${getWhatsAppMessage(data)} ✨`
                 }
             ]
         };
-        
+
+        function loadEventTemplate(templateKey) {
+            const template = eventTemplates[templateKey];
+            if (template) {
+                document.getElementById('eventName').value = template.name;
+                document.getElementById('eventDescription').value = template.description;
+                document.getElementById('additionalInfo').value = template.additional;
+            }
+        }
+
+        function showWhatsAppInstructions() {
+            document.getElementById('whatsappModal').style.display = 'block';
+        }
+
+        function closeWhatsAppModal() {
+            document.getElementById('whatsappModal').style.display = 'none';
+        }
+
+        function getWhatsAppMessage(data, isTelegram = false, customMessage = null) {
+            if (customMessage) {
+                return customMessage + (data.whatsappLink ? ' or join our WhatsApp group' : '');
+            }
+            
+            if (data.whatsappLink) {
+                return isTelegram ? 'WhatsApp group link in DM' : 'Join our WhatsApp group for coordination';
+            } else {
+                return isTelegram ? 'DM for WhatsApp group' : 'Message me privately to join our WhatsApp group';
+            }
+        }
+
+        const greetingVariations = [
+            ['Hey', 'Hi', 'Hello', 'Greetings'],
+            ['everyone', 'folks', 'friends', 'community'],
+            ['! 👋', '! 🌟', '! ✨', '! 🎉']
+        ];
+
+        const endingVariations = [
+            ['Looking forward to', 'Can\'t wait to', 'Excited to', 'Hope to'],
+            ['meeting you', 'seeing you', 'connecting with you'],
+            ['all! ✨', 'there! 💫', '! 🌟', '! 🎉']
+        ];
+
+        function generateVariation(baseTemplate, style = 'neutral') {
+            if (!document.getElementById('varyGreetings').checked) {
+                return baseTemplate;
+            }
+
+            let template = baseTemplate;
+            
+            // Vary greetings
+            if (template.includes('Hey') || template.includes('Hi') || template.includes('Hello')) {
+                const greeting = greetingVariations[0][Math.floor(Math.random() * greetingVariations[0].length)];
+                const audience = greetingVariations[1][Math.floor(Math.random() * greetingVariations[1].length)];
+                const punctuation = greetingVariations[2][Math.floor(Math.random() * greetingVariations[2].length)];
+                
+                template = template.replace(/Hey|Hi|Hello/, greeting);
+                template = template.replace(/everyone|folks|friends|community/, audience);
+            }
+
+            // Vary endings
+            if (template.includes('Looking forward to') || template.includes('Can\'t wait to')) {
+                const start = endingVariations[0][Math.floor(Math.random() * endingVariations[0].length)];
+                const middle = endingVariations[1][Math.floor(Math.random() * endingVariations[1].length)];
+                const end = endingVariations[2][Math.floor(Math.random() * endingVariations[2].length)];
+                
+                template = template.replace(/(Looking forward to|Can't wait to|Excited to|Hope to) (meeting you|seeing you|connecting with you).*$/m, 
+                    start + ' ' + middle + ' ' + end);
+            }
+
+            return template;
+        }
+
         function generateTemplates() {
             const name = document.getElementById('yourName').value.trim();
             const eventName = document.getElementById('eventName').value.trim();
@@ -671,6 +1061,7 @@ Contact ${data.name} for info! 🎈`
             const dateTime = document.getElementById('eventDateTime').value.trim();
             const location = document.getElementById('eventLocation').value.trim();
             const additional = document.getElementById('additionalInfo').value.trim();
+            const whatsappLink = document.getElementById('whatsappLink').value.trim();
             
             if (!name || !eventName || !description || !dateTime || !location) {
                 alert('Please fill in all required fields! 🙏');
@@ -683,13 +1074,17 @@ Contact ${data.name} for info! 🎈`
                 description,
                 dateTime,
                 location,
-                additional
+                additional,
+                whatsappLink
             };
+            
+            // Determine event type for specialized groups
+            const eventType = detectEventType(eventName.toLowerCase(), description.toLowerCase());
             
             // Clear previous templates
             document.getElementById('importantGroups').innerHTML = '';
             document.getElementById('socialMediaTemplates').innerHTML = '';
-            document.getElementById('otherGroups').innerHTML = '';
+            document.getElementById('specializedGroups').innerHTML = '';
             
             // Generate templates for each platform
             platforms.important.forEach(platform => {
@@ -702,9 +1097,12 @@ Contact ${data.name} for info! 🎈`
                 document.getElementById('socialMediaTemplates').appendChild(card);
             });
             
-            platforms.other.forEach(platform => {
-                const card = createTemplateCard(platform, data);
-                document.getElementById('otherGroups').appendChild(card);
+            // Only show relevant specialized groups
+            platforms.specialized.forEach(platform => {
+                if (!platform.relevantFor || platform.relevantFor.includes(eventType)) {
+                    const card = createTemplateCard(platform, data);
+                    document.getElementById('specializedGroups').appendChild(card);
+                }
             });
             
             // Show templates section
@@ -712,6 +1110,16 @@ Contact ${data.name} for info! 🎈`
             
             // Scroll to templates
             document.getElementById('templatesSection').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function detectEventType(eventName, description) {
+            if (eventName.includes('language') || description.includes('language')) return 'language-exchange';
+            if (eventName.includes('game') || eventName.includes('board')) return 'board-games';
+            if (eventName.includes('potluck') || eventName.includes('food') || description.includes('food')) return 'potluck';
+            if (eventName.includes('hike') || eventName.includes('walk')) return 'hiking';
+            if (eventName.includes('picnic') || eventName.includes('park')) return 'picnic';
+            if (eventName.includes('movie') || eventName.includes('film')) return 'movie';
+            return 'general';
         }
         
         function createTemplateCard(platform, data) {
@@ -740,21 +1148,101 @@ Contact ${data.name} for info! 🎈`
             description.className = 'platform-description';
             description.textContent = platform.description;
             
+            // Add warning if exists
+            if (platform.warning) {
+                const warning = document.createElement('div');
+                warning.className = 'warning-box';
+                if (platform.warning.includes('⚠️')) {
+                    warning.className += ' red';
+                }
+                warning.innerHTML = platform.warning;
+                card.appendChild(warning);
+            }
+            
             const content = document.createElement('div');
             content.className = 'template-content';
             content.textContent = platform.template(data);
+            
+            const actions = document.createElement('div');
+            actions.className = 'template-actions';
             
             const copyBtn = document.createElement('button');
             copyBtn.className = 'copy-btn';
             copyBtn.textContent = 'Copy Message 📋';
             copyBtn.onclick = () => copyToClipboard(content.textContent, copyBtn);
             
+            const editBtn = document.createElement('button');
+            editBtn.className = 'edit-btn';
+            editBtn.textContent = 'Edit ✏️';
+            editBtn.onclick = () => editTemplate(content);
+            
+            actions.appendChild(copyBtn);
+            actions.appendChild(editBtn);
+            
             card.appendChild(header);
             card.appendChild(description);
             card.appendChild(content);
-            card.appendChild(copyBtn);
+            card.appendChild(actions);
             
             return card;
+        }
+
+        function editTemplate(contentElement) {
+            const currentText = contentElement.textContent;
+            const textarea = document.createElement('textarea');
+            textarea.value = currentText;
+            textarea.style.width = '100%';
+            textarea.style.minHeight = '150px';
+            textarea.style.padding = '15px';
+            textarea.style.border = '2px solid #667eea';
+            textarea.style.borderRadius = '10px';
+            textarea.style.fontFamily = 'inherit';
+            textarea.style.fontSize = '0.95em';
+            textarea.style.lineHeight = '1.6';
+            
+            const saveBtn = document.createElement('button');
+            saveBtn.textContent = 'Save Changes ✅';
+            saveBtn.style.marginTop = '10px';
+            saveBtn.style.padding = '10px 20px';
+            saveBtn.style.background = '#28a745';
+            saveBtn.style.color = 'white';
+            saveBtn.style.border = 'none';
+            saveBtn.style.borderRadius = '20px';
+            saveBtn.style.cursor = 'pointer';
+            saveBtn.style.fontWeight = '600';
+            
+            const cancelBtn = document.createElement('button');
+            cancelBtn.textContent = 'Cancel ❌';
+            cancelBtn.style.marginTop = '10px';
+            cancelBtn.style.marginLeft = '10px';
+            cancelBtn.style.padding = '10px 20px';
+            cancelBtn.style.background = '#6c757d';
+            cancelBtn.style.color = 'white';
+            cancelBtn.style.border = 'none';
+            cancelBtn.style.borderRadius = '20px';
+            cancelBtn.style.cursor = 'pointer';
+            cancelBtn.style.fontWeight = '600';
+            
+            saveBtn.onclick = () => {
+                contentElement.textContent = textarea.value;
+                contentElement.style.display = 'block';
+                textarea.remove();
+                saveBtn.remove();
+                cancelBtn.remove();
+            };
+            
+            cancelBtn.onclick = () => {
+                contentElement.style.display = 'block';
+                textarea.remove();
+                saveBtn.remove();
+                cancelBtn.remove();
+            };
+            
+            contentElement.style.display = 'none';
+            contentElement.parentNode.insertBefore(textarea, contentElement.nextSibling);
+            contentElement.parentNode.insertBefore(saveBtn, textarea.nextSibling);
+            contentElement.parentNode.insertBefore(cancelBtn, saveBtn.nextSibling);
+            textarea.focus();
         }
         
         function copyToClipboard(text, button) {
@@ -770,6 +1258,14 @@ Contact ${data.name} for info! 🎈`
             }).catch(err => {
                 alert('Failed to copy. Please select and copy manually.');
             });
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            const modal = document.getElementById('whatsappModal');
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
         }
     </script>
 </body>
